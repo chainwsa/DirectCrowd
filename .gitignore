@@ -1,0 +1,13 @@
+.venv
+.vscode
+__pycache__
+outputs
+logs
+multirun
+results
+/data/ind-time-split/
+*.out
+notebooks
+wandb
+dev*
+vis*/*

@@ -1,0 +1,25 @@
+DirectCrowd fine-tuning commands using the SDD-pretrained model weights.
+Each run starts at epoch 0 with a fresh optimizer.
+Activate the DirectCrowd Conda environment first: `conda activate directcrowd`.
+Each command launches via start_training.sh: runs in the background with nohup,
+creates its own results/<project>/run-<ts>/, and captures train.log.
+Run any single line as needed. fusion_mode: SDD/IND-TIME = weighted, others = average.
+
+# SDD (Stanford)
+bash start_training.sh training.project=DirectCrowd_SDD      dataset.datasets=[stanford]       model.checkpoint=pretrained/sdd_path.pth training.epochs=300 training.test_per=10 training.ensemble_fusion_mode=weighted optimizer.lr=0.00005 optimizer.min_lr=0.000005 optimizer.warmup_epochs=10 training.pred_mask.mask_type=forecastfuture training.obs_mask.mask_type=none
+
+# IND-TIME
+bash start_training.sh training.project=DirectCrowd_IND-TIME dataset.datasets=[ind-time-split] model.checkpoint=pretrained/sdd_path.pth training.epochs=300 training.test_per=10 training.ensemble_fusion_mode=weighted optimizer.lr=0.00005 optimizer.min_lr=0.000005 optimizer.warmup_epochs=10 training.pred_mask.mask_type=forecastfuture training.obs_mask.mask_type=none
+
+# FDST
+bash start_training.sh training.project=DirectCrowd_FDST     dataset.datasets=[fdst]           model.checkpoint=pretrained/sdd_path.pth training.epochs=300 training.test_per=10 training.ensemble_fusion_mode=average optimizer.lr=0.00005 optimizer.min_lr=0.000005 optimizer.warmup_epochs=10 training.pred_mask.mask_type=forecastfuture training.obs_mask.mask_type=none
+
+# VSCROWD
+bash start_training.sh training.project=DirectCrowd_VSCROWD  dataset.datasets=[vscrowd]        model.checkpoint=pretrained/sdd_path.pth training.epochs=300 training.test_per=10 training.ensemble_fusion_mode=average optimizer.lr=0.00005 optimizer.min_lr=0.000005 optimizer.warmup_epochs=10 training.pred_mask.mask_type=forecastfuture training.obs_mask.mask_type=none
+
+# JRDB
+bash start_training.sh training.project=DirectCrowd_JRDB     dataset.datasets=[jrdb]           model.checkpoint=pretrained/sdd_path.pth training.epochs=300 training.test_per=10 training.ensemble_fusion_mode=average optimizer.lr=0.00005 optimizer.min_lr=0.000005 optimizer.warmup_epochs=10 training.pred_mask.mask_type=forecastfuture training.obs_mask.mask_type=none
+
+# HT21
+bash start_training.sh training.project=DirectCrowd_HT21     dataset.datasets=[ht21]           model.checkpoint=pretrained/sdd_path.pth training.epochs=300 training.test_per=10 training.ensemble_fusion_mode=average optimizer.lr=0.00005 optimizer.min_lr=0.000005 optimizer.warmup_epochs=10 training.pred_mask.mask_type=forecastfuture training.obs_mask.mask_type=none
+
