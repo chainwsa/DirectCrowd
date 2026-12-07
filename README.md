@@ -34,7 +34,15 @@ python -m pip install -r requirements.txt
 
 Run `git lfs pull` from the repository root to download the included dataset annotations under [`data/`](data/).
 
-We use the same dataset splits and preprocessing protocol as [CrowdMAC](https://github.com/Fujiry0/CrowdMAC). For inD, please request access through the [official dataset website](https://levelxdata.com/ind-dataset/). Place the prepared inD time splits under `data/ind-time-split/`.
+We use the same dataset splits and preprocessing protocol as [CrowdMAC](https://github.com/Fujiry0/CrowdMAC).
+
+- **ETH-UCY.** The processed trajectories for ETH, HOTEL, UNIV, ZARA1, and ZARA2 are in `data/eth_ucy/processed_data/`. [ETH dataset](https://vision.ee.ethz.ch/datsets.html) · [UCY paper](https://doi.org/10.1111/j.1467-8659.2007.01089.x)
+- **SDD.** The Stanford Drone Dataset annotations and reference images are in `data/stanford/`. [SDD project and citation](https://cvgl.stanford.edu/projects/uav_data/)
+- **inD.** Request access through the official dataset website and place the prepared time splits under `data/ind-time-split/`. [inD access and citation](https://levelxdata.com/ind-dataset/)
+- **JRDB.** The processed trajectory annotations are in `data/jrdb/`. The original collection is available through the JRDB website. [JRDB project and citation](https://jrdb.erc.monash.edu/)
+- **FDST.** The processed Fudan-ShanghaiTech head annotations are in `data/fdst/`. [FDST dataset and citation](https://github.com/sweetyy83/Lstn_fdst_dataset)
+- **CroHD (HT21).** The processed head-tracking annotations are in `data/ht21/`. [HT21 benchmark](https://motchallenge.net/data/Head_Tracking_21/) · [CroHD paper](https://openaccess.thecvf.com/content/CVPR2021/html/Sundararaman_Tracking_Pedestrian_Heads_in_Dense_Crowd_CVPR_2021_paper.html)
+- **VSCrowd.** The processed head annotations are in `data/vscrowd/`. [VSCrowd dataset and citation](https://github.com/HopLee6/VSCrowd-Dataset)
 
 We use all datasets solely for noncommercial research. Each dataset remains subject to its original terms. Rights holders can contact the maintainers about licensing concerns, and we will review the request and remove the affected files where appropriate.
 
