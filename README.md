@@ -32,6 +32,8 @@ python -m pip install -r requirements.txt
 
 ## Datasets
 
+Run `git lfs pull` from the repository root to download the included dataset annotations under [`data/`](data/).
+
 We use the same dataset splits and preprocessing protocol as [CrowdMAC](https://github.com/Fujiry0/CrowdMAC). For inD, please request access through the [official dataset website](https://levelxdata.com/ind-dataset/). Place the prepared inD time splits under `data/ind-time-split/`.
 
 We use all datasets solely for noncommercial research. Each dataset remains subject to its original terms. Rights holders can contact the maintainers about licensing concerns, and we will review the request and remove the affected files where appropriate.
