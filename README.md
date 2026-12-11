@@ -2,7 +2,7 @@
 
 Official code for the paper accepted to [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/).
 
-Extended version with a technical appendix · [arXiv:2612.16686](https://arxiv.org/abs/2612.16686)
+Extended version with a technical appendix · [![arXiv: 2612.16686](https://img.shields.io/badge/arXiv-2612.16686-B31B1B?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.16686)
 
 DirectCrowd predicts 12 future crowd density maps from 8 observed maps. It uses a spatiotemporal encoder to condition a diffusion transformer that predicts clean density maps. A patch-wise count loss helps preserve local crowd counts. Across seven benchmarks, the paper reports about 21% lower average Jensen–Shannon divergence than CrowdMAC.
 
@@ -10,7 +10,14 @@ DirectCrowd predicts 12 future crowd density maps from 8 observed maps. It uses 
 
 ## Citation
 
-The proceedings link and BibTeX will be added when available.
+```bibtex
+@article{Ling2026DirectCrowd,
+  title   = {{DirectCrowd}: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting},
+  author  = {Ling, Miaogen and Ni, Yuchen and Sun, Yubao},
+  journal = {arXiv preprint arXiv:2612.16686},
+  year    = {2026}
+}
+```
 
 ## Installation
 
